@@ -1,6 +1,4 @@
-# Webmaster Notes
-
-This page contains information on updating the AZBR website located at http://www.azbrscca.org/. There is also a development mirror, conmmonly referred to as _devsite_ that is used for testing and previewing updates before they are pushed live. The dev site is located at http://dev.azbrscca.org/.
+This page contains information on updating the AZBR website located at http://www.azbrscca.org/. There is also a development mirror, commonly referred to as _devsite_ that is used for testing and previewing updates before they are pushed live. The dev site is located at http://dev.azbrscca.org/.
 
 ## Deploying to the `dev` site
 
