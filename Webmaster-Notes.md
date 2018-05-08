@@ -15,8 +15,8 @@ git checkout 2018-updates
 
 ***Important Notes***
 * **DO NOT** make or push `commit`s from this checkout
-* **DO NOT** remove the `common/Common.php` file_exists
-* if you edit something and need to reset thing to checkout another branch, use `git reset --hard`
+* **DO NOT** remove the `common/Common.php` file
+* if you edit something and need to reset things to checkout another branch, use `git reset --hard`
 * **DO** prune dead branches:
 ```
 git checkout master
