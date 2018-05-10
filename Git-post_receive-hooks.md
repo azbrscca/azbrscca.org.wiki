@@ -4,7 +4,7 @@
 
 ## How does the AZBR site use them?
 
-The live site uses a `post-recieve` hook for automated steps when updates are pushed to the server via `git push livesite`, the remote described in the [[Webmaster-Notes]]. The hook is located on the server at `git/azbrscca.org/live/hooks`. Below is copy of the hook code, since this it is not in version control anywhere. Following that is walk through of it does. The absolute file is removed because that does not need to be public. If one were to login to the server and then run `pwd`, the output can be substitued for `<HOME_DIR>`.
+The live site uses a `post-recieve` hook for automated steps when updates are pushed to the server via `git push livesite`, the remote described in the [[Webmaster-Notes]]. The hook is located on the server at `git/azbrscca.org/live/hooks`. Below is a copy of the entire hook code, since it is not in version control. Following that is a line-by-line walkthrough of what it does. The absolute file path in the hook is removed because that does not need to be publicly visible. To get this value, login to the server via `ssh` and then run `pwd`; the output can be substituted for `<HOME_DIR>`.
 
 
 ```shell
@@ -19,14 +19,14 @@ rm $dir/configure.php
 
 ### Walkthrough
 
-1. Set up. The `dir` varaible is only used once, but the line after got too long otherwise.
+1. Set up. The `dir` variable is only used once, but the line after got too long otherwise.
 ```shell
 #!/bin/sh
 
 dir=<HOME_DIR>/live.azbrscca.org
 ```
 
-2. Checkout the repo (`master` branch) to the `dir` location, overwriting any existing files
+2. Check out the repo (`master` branch) to the `dir` location, overwriting any existing files
 ```shell
 GIT_WORK_TREE=${dir} git checkout -f
 ```
