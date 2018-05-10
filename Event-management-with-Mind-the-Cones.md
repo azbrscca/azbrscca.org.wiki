@@ -1,6 +1,6 @@
 ## What does the webmaster have to do?
 
-The webmaster uses Mind the Cones to create and edit events, record payments for entry fees recieved via Paypal, and to update competition categories (local classes) as needed.
+The webmaster uses Mind the Cones to create and edit events, record payments for entry fees received via Paypal, and to update competition categories (local classes) as needed.
 
 ### Creating and editing events
 
@@ -10,7 +10,7 @@ The webmaster uses Mind the Cones to create and edit events, record payments for
 * To edit an existing event, click the _Action_ button next to the desired event, then click _Edit Event_
 
 *TODOs*
-- what does each type of visibilty do?
+- what does each type of visibility do?
 - copying an existing event
 
 ### Creating and editing event series
@@ -19,7 +19,7 @@ The webmaster uses Mind the Cones to create and edit events, record payments for
 
 ### Recording payments
 
-Paypal payments for events entires go to _payments@azbrscca.org_ and the detail are forwarded to both the treasurer and webmaster. Payments are sometimes not the correct amounts, since the current setup is a "shoping cart" style setup ([here](http://www.azbrscca.org/autocross/paypal.html)); entrants often forget to add time only fees or pick SCCA member fees when they are not a member. Incorrect payments can be sorted out at the registration table the day of the event; the goal here is to get them recorded so that they show up on the entry forms when they are printed.
+Paypal payments for events entries go to _payments@azbrscca.org_ and the details are forwarded to both the treasurer and webmaster. Payments are sometimes not the correct amounts since the current setup is a "shopping cart" style setup ([here](http://www.azbrscca.org/autocross/paypal.html)); entrants often forget to add time only fees or pick SCCA member fees when they are not a member. Incorrect payments can be sorted out at the registration table the day of the event; the goal here is to get them recorded so that they show up on the entry forms when they are printed.
 
 To add or edit payments:
 * Log in to [Mind the Cones](http://www.mindthecones.com/)
