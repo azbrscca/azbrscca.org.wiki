@@ -30,6 +30,7 @@ To add or edit payments:
 **Notes**:
 * the _Payments_ item in the _Action_ drop down is only available once the event has opened for registration 
 * clicking _Save_ only saves the payment update _for that entrant_
+* AZBR charges an additional $2 fee to the entrant to cover Paypal fees; this is not reflected in the _Entry Fee_ displayed in MTC on the _Payments_ page
 
 ### Updating competition categories
 
