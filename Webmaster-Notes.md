@@ -38,7 +38,7 @@ git branch -D some-dead-branch
 
 Deploying to the _livesite_ requires `ssh` access to the _1and1_ host and a `git remote`.
 
-To set up the git remote, run this command while at the root level of the checked out repo. You will only have to do this once.
+To set up the git remote, run this command while at the root level of your local checkout of out repo. You will only have to do this once unless you delete and re-clone.
 
 ```shell
 git remote add livesite ssh://<USERNAME>@<1AND1.HOST><REMOTE_DIR>/git/azbrscca.org/live
@@ -69,4 +69,4 @@ Then, push to _livesite_.
 git push livesite
 ```
 
-That's it! The new changes will be pushed to a mirror of the git repo on the web server. Then that repo will be checked out, overwriting the existing `live.azbrscca.org` subdirectory and running the `configure.php` script. Browse to http://www.azbrscca.org/ and check out the changes.
+That's it! The new changes will be pushed to a mirror of the git repo on the web server. Then the repo will be checked out, overwriting the existing `live.azbrscca.org` subdirectory and running the [[Git-post_receive-hooks]] will run the `configure.php` script. Browse to http://www.azbrscca.org/ and check out the changes.
