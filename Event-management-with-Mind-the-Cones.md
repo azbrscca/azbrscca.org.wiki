@@ -15,7 +15,12 @@ The webmaster uses Mind the Cones to create and edit events, record payments for
 
 ### Creating and editing event series
 
-*TODO*
+* Log in to [Mind the Cones](http://www.mindthecones.com/)
+* Click _Arizona Border Region_ in the top menu, then click _Event Series_ 
+
+To add a new series, click the ➕ button. To edit an existing series, select it from the drop-down. Add events to a series by selecting them from the drop-down on the _Edit_ screen. Events cannot be added to a series until the series has been saved with a name. Events can be added to more than one series (see: Two Days of Awesome).
+
+For the AZBR website, events _must_ be a part of a series before they will show up on the [results page](http://www.azbrscca.org/autocross/results.html). Don't forget to make series results _public_ when appropriate; usually after three of the four events are complete. Series results visibility does not impact event results visibility; as long as the event is part of a series, it will show up on the AZBR site.
 
 ### Recording payments
 
@@ -34,7 +39,17 @@ To add or edit payments:
 
 ### Updating competition categories
 
-*TODO*
+* Log in to [Mind the Cones](http://www.mindthecones.com/)
+* Click _Arizona Border Region_ in the top menu, then click _Competition Categories_ 
+
+To add a new category click the ➕ button. To edit an existing category, select it from the drop-down. Note that changes made to categories take effect immediately and will impact current registrations. Create a new category and hide old ones when appropriate.
+
+Options: 
+_Street Tires Only_ - entrant will receive a warning on registration if they register for this category but indicate they are running competition tires
+_Run Group Choice_ - run group preferences will be disabled for entrants choosing this category
+_Divide By Class_ - results data will be grouped by SCCA class under the category (see: _Open_ class)
+_Category Group_ - AZBR does not make use of this; should always be _AZBR Series Events_
+_Public_ - whether or not an entrant can see, and thus select, a category when they register
 
 ### MOAR!
 
