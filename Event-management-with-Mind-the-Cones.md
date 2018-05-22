@@ -9,9 +9,13 @@ The webmaster uses Mind the Cones to create and edit events, record payments for
 * Click the blue _Add New_ button to create a new event
 * To edit an existing event, click the _Action_ button next to the desired event, then click _Edit Event_
 
-*TODOs*
-- what does each type of visibility do?
-- copying an existing event
+#### Event visibility
+* _Private_ - event is not shown on the front page of Mind the Cones or provided as a part of API calls used by AZBR for the [_Event Calendar_](http://www.azbrscca.org/autocross/calendar.html); the event is available for registration, if open, but providing the registration link. Use case: Davis-Monthan events
+* _Hidden_ - event is not shown on the front page, not provided as part of API responses, and is not available for registration, even if the current date and time falls in the registration period. Use case: alterative to deleting canceled or rescheduled events
+* _Public - default; visible on MTC, data provided in API calls
+
+#### Copying an existing event
+To copy an event, click the button to the right of the ➕ on the _Events_ page. This creates a _Hidden_ copy of the currently selected event with a distinctive name. Registration dates and times carry over from the original event and can be edited without impacting the original event.
 
 ### Creating and editing event series
 
