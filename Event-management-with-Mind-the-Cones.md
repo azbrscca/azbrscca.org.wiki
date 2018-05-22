@@ -45,11 +45,11 @@ To add or edit payments:
 To add a new category click the ➕ button. To edit an existing category, select it from the drop-down. Note that changes made to categories take effect immediately and will impact current registrations. Create a new category and hide old ones when appropriate.
 
 Options: 
-_Street Tires Only_ - entrant will receive a warning on registration if they register for this category but indicate they are running competition tires
-_Run Group Choice_ - run group preferences will be disabled for entrants choosing this category
-_Divide By Class_ - results data will be grouped by SCCA class under the category (see: _Open_ class)
-_Category Group_ - AZBR does not make use of this; should always be _AZBR Series Events_
-_Public_ - whether or not an entrant can see, and thus select, a category when they register
+* _Street Tires Only_ - entrant will receive a warning on registration if they register for this category but indicate they are running competition tires
+* _Run Group Choice_ - run group preferences will be disabled for entrants choosing this category
+* _Divide By Class_ - results data will be grouped by SCCA class under the category (see: _Open_ class)
+* _Category Group_ - AZBR does not make use of this; should always be _AZBR Series Events_
+* _Public_ - whether or not an entrant can see, and thus select, a category when they register
 
 ### MOAR!
 
